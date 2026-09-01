@@ -1,0 +1,12 @@
+    playwright
+    pytest-playwright
+    pytest
+    allure-pytest
+    pyyaml
+    pyodbc
+    imap-tools
+    google-api-python-client
+    google-auth-oauthlib
+    google-auth-httplib2
+    playwright-stealth
+    allure-python-commons

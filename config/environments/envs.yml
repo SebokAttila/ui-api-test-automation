@@ -1,0 +1,7 @@
+tst:
+  base_url: 
+  admin_base_url:
+  browser: chromium
+  headless: true
+  slow_mo: 0
+  timeout: 30000

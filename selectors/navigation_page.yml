@@ -1,0 +1,16 @@
+main_page_button: "//a[@href='/']"
+
+demos_list: "//a[@class='nav-link dropdown-toggle']"
+
+examples_page_button: "//ul[@class='dropdown-menu show']//a[@href='/#examples']"
+apps_page_button: "//ul[@class='dropdown-menu show']//a[@href='/#apps']"
+apis_page_button: "//ul[@class='dropdown-menu show']//a[@href='/#api']"
+assertions_page_button: "//ul[@class='dropdown-menu show']//a[@href='/#assertions']"
+reports_page_button: "//ul[@class='dropdown-menu show']//a[@href='/#reports']"
+
+
+tools_page_button: ""
+tips_page_button: ""
+test_cases_page_button: ""
+api_testing_page_button: ""
+about_page_button: ""
