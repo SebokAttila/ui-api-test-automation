@@ -9,6 +9,9 @@ class NavigationPage(BasePage):
     def __init__(self, page: Page):
         super().__init__(page)
         s = NavigationPage.init_selectors(self)
+        p = NavigationPage.init_path(self)
+
+        self.main_path = s['main_path']
 
         self.main_page_button = page.locator(s['main_page_button'])
 
