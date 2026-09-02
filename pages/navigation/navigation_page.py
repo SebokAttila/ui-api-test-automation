@@ -3,7 +3,7 @@ from playwright.sync_api import Page
 from pages.base_page import BasePage
 
 _SELECTORS_PATH = Path(__file__).parent.parent.parent / 'selectors' / 'navigation' / 'navigation_page.yml'
-_PATHS_PATH = Path(__file__).parent.parent.parent / 'pages' / 'navigation' / 'navigation_page.yml'
+_PATHS_PATH = Path(__file__).parent.parent.parent / 'paths' / 'navigation' / 'navigation_page.yml'
 
 class NavigationPage(BasePage):
     def __init__(self, page: Page):
@@ -11,7 +11,7 @@ class NavigationPage(BasePage):
         s = NavigationPage.init_selectors(self)
         p = NavigationPage.init_path(self)
 
-        self.main_path = s['main_path']
+        self.main_path = p['main_page_url']
 
         self.main_page_button = page.locator(s['main_page_button'])
 
