@@ -29,6 +29,8 @@ class NavigationPage(BasePage):
         self.api_testing_page_button = page.locator(s['api_testing_page_button'])
         self.about_page_button = page.locator(s['about_page_button'])
 
+        self.istqb_exams_button = page.locator(s['istqb_exams_button'])
+
     def init_selectors(self):
         s = self._load_selectors(_SELECTORS_PATH)
         return s

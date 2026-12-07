@@ -8,10 +8,30 @@ def test_navigation(open_main_page: Page):
 
     try:
 
-        print()
+        navigation_steps.navigate_to_examples_page()
+
+        navigation_steps.navigate_to_apps_page()
+
+        navigation_steps.navigate_to_apis_page()
+
+        navigation_steps.navigate_to_assertions_page()
+
+        navigation_steps.navigate_to_reports_page()
+
+        navigation_steps.navigate_to_tools_page()
+
+        navigation_steps.navigate_to_tips_page()
+
+        navigation_steps.navigate_to_test_cases_page()
+
+        navigation_steps.navigate_to_api_testing_page()
+
+        navigation_steps.navigate_to_main_page()
+
+        navigation_steps.navigate_to_about_page()
+
+        navigation_steps.navigate_to_istqb_exams_page()
 
     finally:
 
         pass
-
-
