@@ -1,0 +1,27 @@
+from pathlib import Path
+from playwright.sync_api import Page
+from pages.base_page import BasePage
+
+_SELECTORS_PATH = Path(__file__).parent.parent.parent / 'selectors' / 'login' / 'login_page.yml'
+_PATHS_PATH = Path(__file__).parent.parent.parent / 'paths' / 'login' / 'login_page.yml'
+
+class LoginPage(BasePage):
+    def __init__(self, page: Page):
+        super().__init__(page)
+        s = LoginPage.init_selectors(self)
+        p = LoginPage.init_path(self)
+
+        self.login_path = p['login_page_url']
+
+        self.username_field = page.locator(s['username_field'])
+        self.password_field = page.locator(s['password_field'])
+        self.submit_button = page.locator(s['submit_button'])
+
+
+    def init_selectors(self):
+        s = self._load_selectors(_SELECTORS_PATH)
+        return s
+
+    def init_path(self):
+        p = self._load_paths(_PATHS_PATH)
+        return p
