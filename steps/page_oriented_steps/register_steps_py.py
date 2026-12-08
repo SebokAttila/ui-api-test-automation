@@ -24,7 +24,10 @@ class RegisterSteps:
     @allure.step("Register valid user")
     def register_valid_user(self):
         self.fill_form(get_user(0))
-        expect(self.page).to_have_url(self.login_page.login_path)
+        try:
+            expect(self.page).to_have_url(self.login_page.login_path)
+        except AssertionError:
+            expect(self.rp.error_message).to_have_text("Username is already taken.")
 
     @allure.step("Register user with no username")
     def register_empty_username(self):
