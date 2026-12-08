@@ -1,3 +1,5 @@
 username_field: "//input[@name='username']"
 password_field: "//input[@name='password']"
 submit_button: "//button[@name='submit-login']"
+
+error_message: "//div[@id='flash-message']//b"

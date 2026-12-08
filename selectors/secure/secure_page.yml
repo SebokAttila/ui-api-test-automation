@@ -1,0 +1,4 @@
+profile_button: "//a[text()='View Profile']"
+logout_button: "//i[text()=' Logout']"
+
+error_message: "//div[@id='flash-message']//b"
