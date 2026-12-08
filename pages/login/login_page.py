@@ -17,6 +17,8 @@ class LoginPage(BasePage):
         self.password_field = page.locator(s['password_field'])
         self.submit_button = page.locator(s['submit_button'])
 
+        self.error_message = page.locator(s['error_message'])
+
 
     def init_selectors(self):
         s = self._load_selectors(_SELECTORS_PATH)

@@ -1,6 +1,6 @@
 from playwright.sync_api import Page
 
-from steps.page_oriented_steps.register_steps_py import RegisterSteps
+from steps.page_oriented_steps.register_steps import RegisterSteps
 
 def test_register_valid_user(open_main_page: Page):
     RegisterSteps(open_main_page).register_valid_user()
