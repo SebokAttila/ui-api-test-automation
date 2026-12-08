@@ -31,7 +31,12 @@ class RegisterSteps:
         self.fill_form(get_user(1))
         expect(self.rp.error_message).to_have_text("All fields are required.")
 
+    @allure.step("Register user with no password")
+    def register_empty_password(self):
+        self.fill_form(get_user(2))
+        expect(self.rp.error_message).to_have_text("All fields are required.")
+
     @allure.step("Register user with not matching passwords")
     def register_not_matching_passwords(self):
-        self.fill_form(get_user(2))
+        self.fill_form(get_user(3))
         expect(self.rp.error_message).to_have_text("Passwords do not match.")
