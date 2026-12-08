@@ -14,3 +14,5 @@ tips_page_button: "//div[@id='main-navbar']//a[@href='/tips']"
 test_cases_page_button: "//div[@id='main-navbar']//a[@href='/test-cases']"
 api_testing_page_button: "//div[@id='main-navbar']//a[@href='/notes/api/api-docs/']"
 about_page_button: "//div[@id='main-navbar']//a[@href='/about']"
+
+istqb_exams_button: "//a[@href='https://istqb.expandtesting.com/']"

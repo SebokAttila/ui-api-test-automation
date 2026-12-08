@@ -1,0 +1,6 @@
+username_field: "//input[@name='username']"
+password_field: "//input[@name='password']"
+confirm_password_field: "//input[@name='confirmPassword']"
+submit_button: "//button[text()='Register']"
+
+error_message : "//div[@id='flash-message']//b"
